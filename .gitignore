@@ -1,0 +1,10 @@
+node_modules/
+backend/.env
+backend/db/*.db
+backend/db/*.db-journal
+*.log
+.DS_Store
+Thumbs.db
+.tmp/
+.trae/
+.screenshots/
