@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<!-- 姓名：魏鹏 学号：24001011115 日期：2026-12-03 功能名称：登录页 -->
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>登录 · BLUE CUP 蓝杯咖啡</title>
+  <link rel="stylesheet" href="fonts/iconfont.css">
+  <link rel="stylesheet" href="css/weipeng.css">
+</head>
+<body class="wp_body">
+  <div id="wp_header"></div>
+
+  <main class="wp_auth">
+    <div class="wp_authMedia">
+      <img src="images/barista-brewing.jpg" alt="咖啡师正在冲煮咖啡">
+      <div class="wp_authMediaMask"></div>
+      <div class="wp_authQuote">
+        <h2>好咖啡，<br>值得被认真对待。</h2>
+        <p>登录后可收藏喜欢的咖啡、查看浏览记录，管理员可进入后台维护菜单。</p>
+      </div>
+    </div>
+
+    <div class="wp_authPanel">
+      <h1 class="wp_authTitle">欢迎回来</h1>
+      <p class="wp_authSub">使用你的账号登录 BLUE CUP 蓝杯咖啡</p>
+
+      <form class="wp_form" id="wp_authForm" novalidate>
+        <div class="wp_field">
+          <label for="wp_username">用户名</label>
+          <input class="wp_input" id="wp_username" name="username" type="text" placeholder="3-16 位字母、数字或下划线" autocomplete="username">
+        </div>
+        <div class="wp_field">
+          <label for="wp_password">密码</label>
+          <input class="wp_input" id="wp_password" name="password" type="password" placeholder="不少于 6 位" autocomplete="current-password">
+        </div>
+        <div class="wp_field">
+          <label for="wp_captcha">图形验证码</label>
+          <div class="wp_captchaRow">
+            <input class="wp_input" id="wp_captcha" name="captcha" type="text" maxlength="4" placeholder="输入右侧 4 位字符" autocomplete="off">
+            <div class="wp_captchaBox" id="wp_captchaBox" title="点击刷新验证码">加载中…</div>
+          </div>
+        </div>
+        <div class="wp_formError" id="wp_formError"></div>
+        <button class="wp_btn" id="wp_submitBtn" type="submit" style="width: 100%;">登 录</button>
+      </form>
+
+      <p class="wp_authFoot">还没有账号？<a href="register.html">立即注册</a></p>
+      <div class="wp_demoHint">
+        演示账号：管理员 <strong>admin / admin123</strong>　普通用户 <strong>weipeng / user123</strong>
+      </div>
+    </div>
+  </main>
+
+  <div id="wp_footer"></div>
+
+  <script src="js/api.js"></script>
+  <script src="js/common.js"></script>
+  <script src="js/auth.js"></script>
+</body>
+</html>

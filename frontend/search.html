@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<!-- 姓名：魏鹏 学号：24001011115 日期：2026-12-03 功能名称：搜索结果页 -->
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>搜索 · BLUE CUP 蓝杯咖啡</title>
+  <link rel="stylesheet" href="fonts/iconfont.css">
+  <link rel="stylesheet" href="css/weipeng.css">
+</head>
+<body class="wp_body">
+  <div id="wp_header"></div>
+
+  <main>
+    <section class="wp_pageHero">
+      <div class="wp_container">
+        <div class="wp_breadcrumb">
+          <a href="index.html">首页</a><span>/</span><span>搜索</span>
+        </div>
+        <h1 class="wp_pageTitle">搜索咖啡</h1>
+        <p class="wp_pageDesc">按名称、风味、产区或分类检索在售咖啡，搜索历史只保存在你的浏览器本地。</p>
+        <form class="wp_searchBox" id="wp_searchForm" style="margin-top: 26px; width: 520px;">
+          <input id="wp_searchKw" type="text" placeholder="试试搜索：耶加雪菲 / 拿铁 / 柑橘" autocomplete="off">
+          <button type="submit">搜索</button>
+        </form>
+        <div id="wp_historyWrap" style="margin-top: 18px;">
+          <span class="wp_eyebrow" style="font-size: 11px;">最近搜索</span>
+          <div class="wp_historyChips" id="wp_historyChips"></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="wp_section" style="padding-top: 48px;">
+      <div class="wp_container">
+        <div class="wp_panelHead">
+          <h2 class="wp_panelTitle" id="wp_searchTitle">输入关键词开始搜索</h2>
+          <span class="wp_linkMore" id="wp_searchCount"></span>
+        </div>
+        <div class="wp_productGrid" id="wp_searchGrid"></div>
+        <div class="wp_pager" id="wp_searchPager"></div>
+      </div>
+    </section>
+  </main>
+
+  <div id="wp_footer"></div>
+
+  <script src="js/api.js"></script>
+  <script src="js/common.js"></script>
+  <script src="js/search.js"></script>
+</body>
+</html>

@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<!-- 姓名：魏鹏 学号：24001011115 日期：2026-12-03 功能名称：我的页面 -->
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>我的 · BLUE CUP 蓝杯咖啡</title>
+  <link rel="stylesheet" href="fonts/iconfont.css">
+  <link rel="stylesheet" href="css/weipeng.css">
+</head>
+<body class="wp_body">
+  <div id="wp_header"></div>
+
+  <main>
+    <section class="wp_pageHero">
+      <div class="wp_container">
+        <div class="wp_breadcrumb">
+          <a href="index.html">首页</a><span>/</span><span>我的</span>
+        </div>
+        <h1 class="wp_pageTitle">我的</h1>
+        <p class="wp_pageDesc">管理你的账号信息、收藏与浏览记录，管理员可从本页进入管理后台。</p>
+      </div>
+    </section>
+
+    <section class="wp_section" style="padding-top: 56px;">
+      <div class="wp_container wp_profile">
+        <aside class="wp_profileCard">
+          <div class="wp_avatar" id="wp_avatar">W</div>
+          <h2 class="wp_profileName" id="wp_profileName">加载中…</h2>
+          <p class="wp_profileRole" id="wp_profileRole">MEMBER</p>
+          <ul class="wp_profileInfo" id="wp_profileInfo"></ul>
+          <button class="wp_btn wp_btnGhost wp_btnSm" id="wp_logoutBtn" type="button" style="margin-top: 22px; width: 100%;">退出登录</button>
+          <div class="wp_adminEntry" id="wp_adminEntry" style="display: none;">
+            <h4>管理端入口</h4>
+            <p>维护商品、分类与用户，查看经营仪表盘。</p>
+            <a class="wp_btn" href="admin/index.html">进入管理后台</a>
+          </div>
+        </aside>
+
+        <div>
+          <section class="wp_panel">
+            <div class="wp_panelHead">
+              <h3 class="wp_panelTitle">我的收藏</h3>
+              <span class="wp_linkMore" id="wp_favCount">0 款</span>
+            </div>
+            <div id="wp_favList"><div class="wp_empty">正在加载收藏…</div></div>
+          </section>
+
+          <section class="wp_panel">
+            <div class="wp_panelHead">
+              <h3 class="wp_panelTitle">最近浏览</h3>
+              <button class="wp_btn wp_btnGhost wp_btnSm" id="wp_clearRecent" type="button">清空记录</button>
+            </div>
+            <div id="wp_recentList"><div class="wp_empty">暂无浏览记录</div></div>
+          </section>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <div id="wp_footer"></div>
+
+  <script src="js/api.js"></script>
+  <script src="js/common.js"></script>
+  <script src="js/profile.js"></script>
+</body>
+</html>

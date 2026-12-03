@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+<!-- 姓名：魏鹏 学号：24001011115 日期：2026-12-03 功能名称：首页 -->
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>BLUE CUP 蓝杯咖啡 · 把一杯好咖啡做成日常</title>
+  <meta name="description" content="蓝杯咖啡，小批量新鲜烘焙与单一产区直采，主营手冲单品、意式咖啡、冷萃冰饮与咖啡豆器具。">
+  <link rel="stylesheet" href="fonts/iconfont.css">
+  <link rel="stylesheet" href="css/weipeng.css">
+</head>
+<body class="wp_body">
+  <div id="wp_header"></div>
+
+  <main>
+    <section class="wp_hero">
+      <img class="wp_heroImg" src="images/hero-cafe.jpg" alt="蓝杯咖啡门店手冲吧台">
+      <canvas id="wp_steamCanvas"></canvas>
+      <div class="wp_heroMask"></div>
+      <div class="wp_container wp_heroInner">
+        <span class="wp_heroTag"><i class="iconfont icon-kafei"></i> EST. 2018 · SHANGHAI</span>
+        <h1 class="wp_heroTitle">把一杯好咖啡<br>做成<em>日常</em>。</h1>
+        <p class="wp_heroText">我们只做三件事：直采单一产区咖啡豆、小批量烘焙、在门店里认真冲好每一杯。没有多余的糖浆，只有咖啡本来的味道。</p>
+        <div class="wp_heroActions">
+          <a class="wp_btn wp_btnLight" href="list.html">浏览菜单</a>
+          <a class="wp_btn wp_btnGhost" href="about.html">了解品牌故事</a>
+        </div>
+      </div>
+      <span class="wp_heroMeta">FRESHLY ROASTED · SMALL BATCH</span>
+    </section>
+
+    <div class="wp_ticker">
+      <div class="wp_tickerTrack">
+        <span>单一产区直采</span><span>48 小时新鲜烘焙</span><span>手冲现磨</span><span>门店自提</span>
+        <span>单一产区直采</span><span>48 小时新鲜烘焙</span><span>手冲现磨</span><span>门店自提</span>
+      </div>
+    </div>
+
+    <section class="wp_section">
+      <div class="wp_container">
+        <div class="wp_sectionHead">
+          <div>
+            <span class="wp_eyebrow">Featured</span>
+            <h2 class="wp_sectionTitle">本季精选咖啡</h2>
+            <p class="wp_sectionDesc">按产季轮换的六款豆子与饮品，从浅烘花香到深烘巧克力，找到属于你的那一杯。</p>
+          </div>
+          <div class="wp_carouselBtns">
+            <button class="wp_roundBtn" id="wp_prevBtn" type="button" aria-label="上一组">←</button>
+            <button class="wp_roundBtn" id="wp_nextBtn" type="button" aria-label="下一组">→</button>
+          </div>
+        </div>
+
+        <div class="wp_carousel" id="wp_featuredCarousel">
+          <div class="wp_carouselViewport">
+            <div class="wp_carouselTrack" id="wp_featuredTrack">
+              <div class="wp_card wp_carouselItem">
+                <div class="wp_cardMedia wp_skeleton"></div>
+                <div class="wp_cardBody">
+                  <h3 class="wp_cardTitle">正在加载…</h3>
+                  <p class="wp_cardSub">从后端接口读取精选咖啡</p>
+                </div>
+              </div>
+            </div>
+          </div>
+          <div class="wp_dots wp_carouselDots" id="wp_featuredDots"></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="wp_section wp_sectionAlt">
+      <div class="wp_container">
+        <div class="wp_sectionHead">
+          <div>
+            <span class="wp_eyebrow">Menu</span>
+            <h2 class="wp_sectionTitle">按你此刻的心情点单</h2>
+            <p class="wp_sectionDesc">单品、意式、冷萃与咖啡豆，四类菜单实时来自数据库，切换分类即刻更新。</p>
+          </div>
+          <a class="wp_linkMore" href="list.html">查看完整菜单</a>
+        </div>
+        <div class="wp_tabs" id="wp_homeTabs" style="margin-bottom: 34px;"></div>
+        <div class="wp_productGrid" id="wp_homeGrid"></div>
+      </div>
+    </section>
+
+    <section class="wp_section">
+      <div class="wp_container wp_split">
+        <div class="wp_splitMedia wp_fadeUp">
+          <img src="images/brand-roastery.jpg" alt="蓝杯咖啡烘焙工坊">
+        </div>
+        <div class="wp_splitText wp_fadeUp">
+          <span class="wp_eyebrow">Our Story</span>
+          <h2 class="wp_sectionTitle">从一间烘焙小工坊开始</h2>
+          <p>2018 年，我们在上海安福路开出第一家只有六个座位的小店。为了找到干净的果酸与甜感，我们直接飞往产区杯测，把样品带回工坊反复烘焙。</p>
+          <p>今天，烘焙机依旧每天只开三炉。小批量意味着更频繁的杯测、更短的赏味期，也意味着你手里的每一杯，都还在最佳风味里。</p>
+          <div class="wp_stats">
+            <div>
+              <div class="wp_statNum">7</div>
+              <div class="wp_statLabel">年烘焙经验</div>
+            </div>
+            <div>
+              <div class="wp_statNum">12</div>
+              <div class="wp_statLabel">在售咖啡产品</div>
+            </div>
+            <div>
+              <div class="wp_statNum">3</div>
+              <div class="wp_statLabel">城市门店</div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="wp_section wp_sectionAlt">
+      <div class="wp_container">
+        <div class="wp_aiPanel wp_fadeUp">
+          <div>
+            <span class="wp_eyebrow">AI Coffee Advisor</span>
+            <h2 class="wp_aiTitle">不知道喝什么？<br>让 AI 帮你挑一杯</h2>
+            <p class="wp_aiDesc">选择此刻偏好的风味，咖啡顾问会从在售菜单中给出推荐与理由。未配置大模型密钥时，由后端按风味规则推荐。</p>
+            <span class="wp_aiMode" id="wp_aiMode">MODE · LOCAL RULES</span>
+          </div>
+          <div>
+            <div class="wp_chips" id="wp_aiChips">
+              <button class="wp_chip wp_active" type="button" data-taste="nutty">坚果焦糖</button>
+              <button class="wp_chip" type="button" data-taste="fruity">果香明亮</button>
+              <button class="wp_chip" type="button" data-taste="chocolate">黑巧醇厚</button>
+              <button class="wp_chip" type="button" data-taste="light">清爽轻盈</button>
+            </div>
+            <input class="wp_aiQuestion" id="wp_aiQuestion" type="text" maxlength="60" placeholder="补充一句：今天想喝热的还是冰的？（选填）">
+            <button class="wp_btn wp_btnLight" id="wp_aiBtn" type="button">生成我的推荐</button>
+            <div class="wp_aiResult" id="wp_aiResult" style="margin-top: 24px;">
+              <p class="wp_aiSummary">点击上方按钮，开始你的风味推荐。</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <div id="wp_footer"></div>
+
+  <script src="js/api.js"></script>
+  <script src="js/common.js"></script>
+  <script src="js/home.js"></script>
+</body>
+</html>

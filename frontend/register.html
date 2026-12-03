@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<!-- 姓名：魏鹏 学号：24001011115 日期：2026-12-03 功能名称：注册页 -->
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>注册 · BLUE CUP 蓝杯咖啡</title>
+  <link rel="stylesheet" href="fonts/iconfont.css">
+  <link rel="stylesheet" href="css/weipeng.css">
+</head>
+<body class="wp_body">
+  <div id="wp_header"></div>
+
+  <main class="wp_auth">
+    <div class="wp_authMedia">
+      <img src="images/latte-art-golden.jpg" alt="金色拉花咖啡">
+      <div class="wp_authMediaMask"></div>
+      <div class="wp_authQuote">
+        <h2>加入蓝杯，<br>记录你的每一杯。</h2>
+        <p>注册后可收藏咖啡、保存浏览记录；我们不会向第三方泄露你的信息。</p>
+      </div>
+    </div>
+
+    <div class="wp_authPanel">
+      <h1 class="wp_authTitle">创建账号</h1>
+      <p class="wp_authSub">填写以下信息完成注册</p>
+
+      <form class="wp_form" id="wp_authForm" novalidate>
+        <div class="wp_field">
+          <label for="wp_username">用户名</label>
+          <input class="wp_input" id="wp_username" name="username" type="text" placeholder="3-16 位字母、数字或下划线" autocomplete="username">
+        </div>
+        <div class="wp_field">
+          <label for="wp_email">邮箱</label>
+          <input class="wp_input" id="wp_email" name="email" type="email" placeholder="name@example.com" autocomplete="email">
+        </div>
+        <div class="wp_field">
+          <label for="wp_phone">手机号（选填）</label>
+          <input class="wp_input" id="wp_phone" name="phone" type="tel" placeholder="11 位手机号" autocomplete="tel">
+        </div>
+        <div class="wp_field">
+          <label for="wp_password">密码</label>
+          <input class="wp_input" id="wp_password" name="password" type="password" placeholder="不少于 6 位" autocomplete="new-password">
+        </div>
+        <div class="wp_field">
+          <label for="wp_password2">确认密码</label>
+          <input class="wp_input" id="wp_password2" name="password2" type="password" placeholder="请再次输入密码" autocomplete="new-password">
+        </div>
+        <div class="wp_field">
+          <label for="wp_captcha">图形验证码</label>
+          <div class="wp_captchaRow">
+            <input class="wp_input" id="wp_captcha" name="captcha" type="text" maxlength="4" placeholder="输入右侧 4 位字符" autocomplete="off">
+            <div class="wp_captchaBox" id="wp_captchaBox" title="点击刷新验证码">加载中…</div>
+          </div>
+        </div>
+        <div class="wp_formError" id="wp_formError"></div>
+        <button class="wp_btn" id="wp_submitBtn" type="submit" style="width: 100%;">注 册</button>
+      </form>
+
+      <p class="wp_authFoot">已有账号？<a href="login.html">返回登录</a></p>
+    </div>
+  </main>
+
+  <div id="wp_footer"></div>
+
+  <script src="js/api.js"></script>
+  <script src="js/common.js"></script>
+  <script src="js/auth.js"></script>
+</body>
+</html>
