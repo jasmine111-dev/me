@@ -1,0 +1,14 @@
+{
+  "name": "wp-coffee-brand-backend",
+  "version": "1.0.0",
+  "private": true,
+  "description": "咖啡厅品牌设计后端服务：Express + Node 内置 SQLite",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "seed": "node db/seed.js"
+  },
+  "dependencies": {
+    "express": "^4.21.2"
+  }
+}
