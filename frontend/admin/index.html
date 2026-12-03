@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<!-- 姓名：魏鹏 学号：24001011115 日期：2026-12-03 功能名称：管理端仪表盘 -->
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>仪表盘 · 蓝杯咖啡管理后台</title>
+  <link rel="stylesheet" href="../fonts/iconfont.css">
+  <link rel="stylesheet" href="../css/weipeng.css">
+  <link rel="stylesheet" href="../css/admin.css">
+</head>
+<body class="wp_adminBody">
+  <div class="wp_adminLayout">
+    <aside class="wp_adminSide" id="wp_adminSide"></aside>
+    <div class="wp_adminMain">
+      <div class="wp_adminTop" id="wp_adminTop" data-title="仪表盘"></div>
+      <div class="wp_adminContent">
+        <div class="wp_adminTip">仪表盘数据全部来自 <strong>GET /api/admin/stats/overview</strong>，图表使用本地 ECharts 渲染。</div>
+
+        <div class="wp_statGrid" id="wp_statGrid">
+          <div class="wp_statCard"><span>在售商品</span><strong>--</strong><em>商品总数</em></div>
+          <div class="wp_statCard"><span>商品分类</span><strong>--</strong><em>菜单分类数</em></div>
+          <div class="wp_statCard"><span>注册用户</span><strong>--</strong><em>含管理员账号</em></div>
+          <div class="wp_statCard"><span>收藏总数</span><strong>--</strong><em>用户收藏记录</em></div>
+        </div>
+
+        <div class="wp_chartGrid">
+          <div class="wp_chartCard">
+            <h3>分类商品占比</h3>
+            <p>各分类在售商品数量</p>
+            <div class="wp_chart" id="wp_chartCategory"></div>
+          </div>
+          <div class="wp_chartCard">
+            <h3>近 7 天注册趋势</h3>
+            <p>按注册日期统计的新增用户</p>
+            <div class="wp_chart" id="wp_chartUsers"></div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <script src="../vendor/echarts.min.js"></script>
+  <script src="../js/api.js"></script>
+  <script src="../js/admin.js"></script>
+  <script src="../js/admin-dashboard.js"></script>
+</body>
+</html>

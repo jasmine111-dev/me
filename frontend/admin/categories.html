@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<!-- 姓名：魏鹏 学号：24001011115 日期：2026-12-03 功能名称：后台分类管理 -->
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>分类管理 · 蓝杯咖啡管理后台</title>
+  <link rel="stylesheet" href="../fonts/iconfont.css">
+  <link rel="stylesheet" href="../css/weipeng.css">
+  <link rel="stylesheet" href="../css/admin.css">
+</head>
+<body class="wp_adminBody">
+  <div class="wp_adminLayout">
+    <aside class="wp_adminSide" id="wp_adminSide"></aside>
+    <div class="wp_adminMain">
+      <div class="wp_adminTop" id="wp_adminTop" data-title="分类管理"></div>
+      <div class="wp_adminContent">
+        <div class="wp_adminToolbar">
+          <form class="wp_adminSearch" id="wp_searchForm">
+            <input id="wp_searchKw" type="text" placeholder="搜索分类名称 / slug">
+            <button type="submit">搜索</button>
+          </form>
+          <button class="wp_adminBtn wp_adminBtnPrimary" id="wp_addBtn" type="button">+ 新增分类</button>
+        </div>
+
+        <div class="wp_tableWrap">
+          <table class="wp_table">
+            <thead>
+              <tr>
+                <th style="width: 70px;">ID</th>
+                <th>分类名称</th>
+                <th>slug</th>
+                <th>描述</th>
+                <th>排序</th>
+                <th>商品数</th>
+                <th style="width: 150px;">操作</th>
+              </tr>
+            </thead>
+            <tbody id="wp_tableBody">
+              <tr><td colspan="7" class="wp_empty">正在加载分类…</td></tr>
+            </tbody>
+          </table>
+        </div>
+        <div class="wp_adminPager" id="wp_pager"></div>
+      </div>
+    </div>
+  </div>
+
+  <div class="wp_modalMask" id="wp_modalMask">
+    <div class="wp_modal" style="width: 560px;">
+      <div class="wp_modalHead">
+        <h3 id="wp_modalTitle">新增分类</h3>
+        <button class="wp_modalClose" type="button" id="wp_modalClose">×</button>
+      </div>
+      <form class="wp_formGrid" id="wp_categoryForm">
+        <div class="wp_field">
+          <label for="wp_f_name">分类名称</label>
+          <input class="wp_input" id="wp_f_name" type="text" placeholder="单品咖啡" required>
+        </div>
+        <div class="wp_field">
+          <label for="wp_f_slug">slug（英文小写）</label>
+          <input class="wp_input" id="wp_f_slug" type="text" placeholder="single-origin" required>
+        </div>
+        <div class="wp_field wp_fieldFull">
+          <label for="wp_f_desc">分类描述</label>
+          <textarea class="wp_textarea" id="wp_f_desc" placeholder="用于前台分类筛选与说明"></textarea>
+        </div>
+        <div class="wp_field">
+          <label for="wp_f_sort">排序值（越小越前）</label>
+          <input class="wp_input" id="wp_f_sort" type="number" value="0">
+        </div>
+      </form>
+      <div class="wp_modalActions">
+        <button class="wp_adminBtn" type="button" id="wp_cancelBtn">取消</button>
+        <button class="wp_adminBtn wp_adminBtnPrimary" type="button" id="wp_saveBtn">保存</button>
+      </div>
+    </div>
+  </div>
+
+  <script src="../js/api.js"></script>
+  <script src="../js/admin.js"></script>
+  <script src="../js/admin-categories.js"></script>
+</body>
+</html>

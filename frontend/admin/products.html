@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<!-- 姓名：魏鹏 学号：24001011115 日期：2026-12-03 功能名称：后台商品管理 -->
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>商品管理 · 蓝杯咖啡管理后台</title>
+  <link rel="stylesheet" href="../fonts/iconfont.css">
+  <link rel="stylesheet" href="../css/weipeng.css">
+  <link rel="stylesheet" href="../css/admin.css">
+</head>
+<body class="wp_adminBody">
+  <div class="wp_adminLayout">
+    <aside class="wp_adminSide" id="wp_adminSide"></aside>
+    <div class="wp_adminMain">
+      <div class="wp_adminTop" id="wp_adminTop" data-title="商品管理"></div>
+      <div class="wp_adminContent">
+        <div class="wp_adminToolbar">
+          <form class="wp_adminSearch" id="wp_searchForm">
+            <input id="wp_searchKw" type="text" placeholder="搜索商品名称 / 产区 / 风味">
+            <button type="submit">搜索</button>
+          </form>
+          <button class="wp_adminBtn wp_adminBtnPrimary" id="wp_addBtn" type="button">+ 新增商品</button>
+        </div>
+
+        <div class="wp_tableWrap">
+          <table class="wp_table">
+            <thead>
+              <tr>
+                <th style="width: 84px;">图片</th>
+                <th>商品名称</th>
+                <th>分类</th>
+                <th>价格</th>
+                <th>烘焙度</th>
+                <th>状态</th>
+                <th>创建时间</th>
+                <th style="width: 150px;">操作</th>
+              </tr>
+            </thead>
+            <tbody id="wp_tableBody">
+              <tr><td colspan="8" class="wp_empty">正在加载商品…</td></tr>
+            </tbody>
+          </table>
+        </div>
+        <div class="wp_adminPager" id="wp_pager"></div>
+      </div>
+    </div>
+  </div>
+
+  <div class="wp_modalMask" id="wp_modalMask">
+    <div class="wp_modal">
+      <div class="wp_modalHead">
+        <h3 id="wp_modalTitle">新增商品</h3>
+        <button class="wp_modalClose" type="button" id="wp_modalClose">×</button>
+      </div>
+      <form class="wp_formGrid" id="wp_productForm">
+        <div class="wp_field">
+          <label for="wp_f_name">商品名称</label>
+          <input class="wp_input" id="wp_f_name" type="text" required>
+        </div>
+        <div class="wp_field">
+          <label for="wp_f_category">所属分类</label>
+          <select class="wp_select" id="wp_f_category"></select>
+        </div>
+        <div class="wp_field">
+          <label for="wp_f_price">价格（元）</label>
+          <input class="wp_input" id="wp_f_price" type="number" min="0" step="0.01" required>
+        </div>
+        <div class="wp_field">
+          <label for="wp_f_roast">烘焙度</label>
+          <input class="wp_input" id="wp_f_roast" type="text" placeholder="浅烘 / 中烘 / 中深烘">
+        </div>
+        <div class="wp_field">
+          <label for="wp_f_flavor">风味</label>
+          <input class="wp_input" id="wp_f_flavor" type="text" placeholder="焦糖、坚果、黑巧">
+        </div>
+        <div class="wp_field">
+          <label for="wp_f_origin">产地</label>
+          <input class="wp_input" id="wp_f_origin" type="text" placeholder="埃塞俄比亚 耶加雪菲">
+        </div>
+        <div class="wp_field">
+          <label for="wp_f_image">图片文件名</label>
+          <input class="wp_input" id="wp_f_image" type="text" list="wp_imageList" placeholder="coffee-beans.jpg">
+          <datalist id="wp_imageList"></datalist>
+        </div>
+        <div class="wp_field">
+          <label for="wp_f_status">上架状态</label>
+          <label style="display: flex; align-items: center; gap: 8px; font-size: 13px; letter-spacing: 0; color: var(--wp_ink);">
+            <input id="wp_f_status" type="checkbox" checked> 上架销售
+          </label>
+        </div>
+        <div class="wp_field wp_fieldFull">
+          <label for="wp_f_subtitle">一句话介绍</label>
+          <input class="wp_input" id="wp_f_subtitle" type="text" placeholder="花香与柑橘的清晨">
+        </div>
+        <div class="wp_field wp_fieldFull">
+          <label for="wp_f_desc">商品详情</label>
+          <textarea class="wp_textarea" id="wp_f_desc" placeholder="描述处理法、冲煮建议与口感"></textarea>
+        </div>
+      </form>
+      <div class="wp_modalActions">
+        <button class="wp_adminBtn" type="button" id="wp_cancelBtn">取消</button>
+        <button class="wp_adminBtn wp_adminBtnPrimary" type="button" id="wp_saveBtn">保存</button>
+      </div>
+    </div>
+  </div>
+
+  <script src="../js/api.js"></script>
+  <script src="../js/admin.js"></script>
+  <script src="../js/admin-products.js"></script>
+</body>
+</html>

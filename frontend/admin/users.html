@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<!-- 姓名：魏鹏 学号：24001011115 日期：2026-12-03 功能名称：后台用户管理 -->
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>用户管理 · 蓝杯咖啡管理后台</title>
+  <link rel="stylesheet" href="../fonts/iconfont.css">
+  <link rel="stylesheet" href="../css/weipeng.css">
+  <link rel="stylesheet" href="../css/admin.css">
+</head>
+<body class="wp_adminBody">
+  <div class="wp_adminLayout">
+    <aside class="wp_adminSide" id="wp_adminSide"></aside>
+    <div class="wp_adminMain">
+      <div class="wp_adminTop" id="wp_adminTop" data-title="用户管理"></div>
+      <div class="wp_adminContent">
+        <div class="wp_adminToolbar">
+          <form class="wp_adminSearch" id="wp_searchForm">
+            <input id="wp_searchKw" type="text" placeholder="搜索用户名 / 邮箱 / 手机号">
+            <button type="submit">搜索</button>
+          </form>
+          <button class="wp_adminBtn wp_adminBtnPrimary" id="wp_addBtn" type="button">+ 新增用户</button>
+        </div>
+
+        <div class="wp_tableWrap">
+          <table class="wp_table">
+            <thead>
+              <tr>
+                <th style="width: 70px;">ID</th>
+                <th>用户名</th>
+                <th>邮箱</th>
+                <th>手机号</th>
+                <th>角色</th>
+                <th>注册时间</th>
+                <th style="width: 150px;">操作</th>
+              </tr>
+            </thead>
+            <tbody id="wp_tableBody">
+              <tr><td colspan="7" class="wp_empty">正在加载用户…</td></tr>
+            </tbody>
+          </table>
+        </div>
+        <div class="wp_adminPager" id="wp_pager"></div>
+      </div>
+    </div>
+  </div>
+
+  <div class="wp_modalMask" id="wp_modalMask">
+    <div class="wp_modal" style="width: 560px;">
+      <div class="wp_modalHead">
+        <h3 id="wp_modalTitle">新增用户</h3>
+        <button class="wp_modalClose" type="button" id="wp_modalClose">×</button>
+      </div>
+      <form class="wp_formGrid" id="wp_userForm">
+        <div class="wp_field">
+          <label for="wp_f_username">用户名</label>
+          <input class="wp_input" id="wp_f_username" type="text" placeholder="3-16 位字母、数字或下划线" required>
+        </div>
+        <div class="wp_field">
+          <label for="wp_f_password">密码</label>
+          <input class="wp_input" id="wp_f_password" type="password" placeholder="不少于 6 位">
+        </div>
+        <div class="wp_field">
+          <label for="wp_f_email">邮箱</label>
+          <input class="wp_input" id="wp_f_email" type="email" placeholder="name@example.com">
+        </div>
+        <div class="wp_field">
+          <label for="wp_f_phone">手机号</label>
+          <input class="wp_input" id="wp_f_phone" type="tel" placeholder="11 位手机号">
+        </div>
+        <div class="wp_field">
+          <label for="wp_f_role">角色</label>
+          <select class="wp_select" id="wp_f_role">
+            <option value="user">普通用户</option>
+            <option value="admin">管理员</option>
+          </select>
+        </div>
+      </form>
+      <div class="wp_modalActions">
+        <button class="wp_adminBtn" type="button" id="wp_cancelBtn">取消</button>
+        <button class="wp_adminBtn wp_adminBtnPrimary" type="button" id="wp_saveBtn">保存</button>
+      </div>
+    </div>
+  </div>
+
+  <script src="../js/api.js"></script>
+  <script src="../js/admin.js"></script>
+  <script src="../js/admin-users.js"></script>
+</body>
+</html>
