@@ -1337,3 +1337,431 @@ button { cursor: pointer; }
 }
 
 .wp_404Num { font-family: var(--wp_serif); font-size: 120px; line-height: 1; color: var(--wp_blue); }
+
+/* ==================== 首页：Blue Bottle 风格版式 ==================== */
+.wp_headerTextLink { display: none; }
+
+.wp_home { --wp_cyan: #00a9e0; background: #fff; }
+
+/* —— 顶部公告条 —— */
+.wp_home .wp_topbar {
+  background: var(--wp_cyan);
+  color: #fff;
+  font-size: 11px;
+  letter-spacing: 0.06em;
+}
+
+.wp_home .wp_topbar .wp_container {
+  justify-content: center;
+  gap: 28px;
+  height: 30px;
+}
+
+.wp_home .wp_topbar em { color: #fff; font-weight: 600; }
+
+/* —— 页头 —— */
+.wp_home .wp_header {
+  background: #fff;
+  border-bottom: 1px solid #ececec;
+  backdrop-filter: none;
+}
+
+.wp_home .wp_header.wp_scrolled { box-shadow: 0 6px 18px rgba(0, 0, 0, 0.06); }
+
+.wp_home .wp_headerInner {
+  height: 78px;
+  justify-content: flex-start;
+  gap: 62px;
+}
+
+.wp_home .wp_logo .iconfont {
+  font-size: 34px;
+  color: var(--wp_cyan);
+}
+
+.wp_home .wp_logoText {
+  font-family: var(--wp_sans);
+  font-size: 16px;
+  font-weight: 500;
+  letter-spacing: 0.24em;
+}
+
+.wp_home .wp_logoText em { display: none; }
+
+.wp_home .wp_nav {
+  gap: 38px;
+  font-size: 13px;
+  letter-spacing: 0.05em;
+}
+
+.wp_home .wp_nav a::after {
+  bottom: 0;
+  background: var(--wp_ink);
+}
+
+.wp_home .wp_nav a:hover,
+.wp_home .wp_nav a.wp_active { color: var(--wp_ink); }
+
+.wp_home .wp_headerActions {
+  margin-left: auto;
+  gap: 26px;
+}
+
+.wp_home .wp_userLink {
+  padding: 0;
+  border: none;
+  border-radius: 0;
+  font-size: 12px;
+  letter-spacing: 0.08em;
+}
+
+.wp_home .wp_userLink .iconfont { font-size: 14px; }
+
+.wp_home .wp_userLink:hover {
+  background: transparent;
+  color: var(--wp_cyan);
+}
+
+.wp_home .wp_userLink:hover .iconfont { color: var(--wp_cyan); }
+
+.wp_home .wp_headerTextLink {
+  display: inline-block;
+  font-size: 12px;
+  letter-spacing: 0.08em;
+  transition: color 0.25s ease;
+}
+
+.wp_home .wp_headerTextLink:hover { color: var(--wp_cyan); }
+
+/* —— 首屏横幅 —— */
+.wp_home .wp_hero {
+  height: 680px;
+  background: #141210;
+}
+
+.wp_home .wp_heroImg { opacity: 1; transform: scale(1.01); }
+.wp_home .wp_hero:hover .wp_heroImg { transform: scale(1.04); }
+
+.wp_home .wp_heroMask {
+  background: linear-gradient(90deg, rgba(10, 9, 7, 0.84) 0%, rgba(10, 9, 7, 0.56) 40%, rgba(10, 9, 7, 0.1) 74%);
+}
+
+.wp_home .wp_heroKicker {
+  font-size: 11px;
+  letter-spacing: 0.42em;
+  color: rgba(255, 255, 255, 0.82);
+}
+
+.wp_home .wp_heroTitle {
+  margin-top: 22px;
+  font-family: var(--wp_sans);
+  font-size: 66px;
+  font-weight: 300;
+  line-height: 1.2;
+  letter-spacing: 0.08em;
+  color: #fff;
+}
+
+.wp_home .wp_heroText {
+  max-width: 460px;
+  margin-top: 22px;
+  color: rgba(255, 255, 255, 0.7);
+  font-size: 14px;
+  line-height: 1.9;
+}
+
+.wp_home .wp_heroActions {
+  align-items: center;
+  gap: 28px;
+  margin-top: 36px;
+}
+
+.wp_home .wp_btnCyan {
+  min-height: 46px;
+  padding: 0 32px;
+  border-radius: 0;
+  background: var(--wp_cyan);
+  color: #fff;
+  font-size: 12px;
+  letter-spacing: 0.16em;
+}
+
+.wp_home .wp_btnCyan:hover {
+  background: #008fbe;
+  transform: none;
+}
+
+.wp_home .wp_heroLink {
+  padding-bottom: 2px;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.4);
+  color: #fff;
+  font-size: 12px;
+  letter-spacing: 0.12em;
+  transition: border-color 0.25s ease;
+}
+
+.wp_home .wp_heroLink:hover { border-color: #fff; }
+
+/* —— 品牌条带 —— */
+.wp_home .wp_ticker {
+  padding: 0;
+  background: #fff;
+  border-bottom: 1px solid #ececec;
+}
+
+.wp_home .wp_tickerTrack {
+  width: 100%;
+  justify-content: center;
+  gap: 0;
+  animation: none;
+  font-family: var(--wp_sans);
+  font-size: 11px;
+  letter-spacing: 0.24em;
+  color: #444;
+}
+
+.wp_home .wp_tickerTrack span {
+  padding: 20px 54px;
+  border-right: 1px solid #e8e8e8;
+}
+
+.wp_home .wp_tickerTrack span:last-child { border-right: none; }
+.wp_home .wp_tickerTrack span::before { content: none; }
+
+/* —— 区块与标题 —— */
+.wp_home .wp_section { padding: 96px 0; background: #fff; }
+.wp_home .wp_sectionAlt { background: #f7f6f4; }
+
+.wp_home .wp_eyebrow {
+  font-size: 11px;
+  letter-spacing: 0.3em;
+  color: #9a9a9a;
+}
+
+.wp_home .wp_eyebrow::before { display: none; }
+
+.wp_home .wp_sectionTitle {
+  margin-top: 12px;
+  font-family: var(--wp_sans);
+  font-size: 36px;
+  font-weight: 400;
+  letter-spacing: 0.05em;
+}
+
+.wp_home .wp_sectionDesc {
+  max-width: 520px;
+  font-size: 13px;
+  color: #7d7d7d;
+}
+
+/* —— 商品卡片 —— */
+.wp_home .wp_card {
+  background: transparent;
+  border: none;
+}
+
+.wp_home .wp_card:hover {
+  transform: none;
+  box-shadow: none;
+  border-color: transparent;
+}
+
+.wp_home .wp_cardMedia { aspect-ratio: 4 / 5; background: #f2f1ef; }
+.wp_home .wp_card:hover .wp_cardMedia img { transform: scale(1.04); }
+
+.wp_home .wp_cardBadge {
+  left: 10px;
+  top: 10px;
+  padding: 3px 8px;
+  border-radius: 0;
+  background: rgba(255, 255, 255, 0.92);
+  color: var(--wp_ink);
+  font-size: 10px;
+  letter-spacing: 0.12em;
+}
+
+.wp_home .wp_cardFav {
+  right: 10px;
+  top: 10px;
+  border-radius: 0;
+  background: rgba(255, 255, 255, 0.92);
+}
+
+.wp_home .wp_cardFav.wp_on { background: var(--wp_cyan); }
+
+.wp_home .wp_cardBody {
+  gap: 6px;
+  padding: 16px 0 0;
+}
+
+.wp_home .wp_cardTitle {
+  font-family: var(--wp_sans);
+  font-size: 15px;
+  letter-spacing: 0.02em;
+}
+
+.wp_home .wp_cardSub { font-size: 12px; color: #8a8a8a; }
+
+.wp_home .wp_cardMeta {
+  margin-top: 6px;
+  padding-top: 6px;
+  border-top: none;
+}
+
+.wp_home .wp_price {
+  font-family: var(--wp_sans);
+  font-size: 14px;
+  color: var(--wp_ink);
+}
+
+.wp_home .wp_linkMore { color: var(--wp_ink); font-size: 11px; }
+
+.wp_home .wp_roundBtn {
+  width: 42px;
+  height: 42px;
+  border-radius: 0;
+  border-color: #ddd;
+}
+
+.wp_home .wp_roundBtn:hover { background: var(--wp_ink); border-color: var(--wp_ink); }
+
+.wp_home .wp_dot {
+  width: 6px;
+  height: 6px;
+  border-radius: 50%;
+  background: #d2d2d2;
+}
+
+.wp_home .wp_dot.wp_active {
+  width: 6px;
+  border-radius: 50%;
+  background: var(--wp_ink);
+}
+
+/* —— 分类选项卡 —— */
+.wp_home .wp_tabs {
+  gap: 34px;
+  border-bottom: 1px solid #e6e6e6;
+}
+
+.wp_home .wp_tab {
+  position: relative;
+  padding: 0 0 12px;
+  border: none;
+  border-radius: 0;
+  background: transparent;
+  color: #8a8a8a;
+  font-size: 12px;
+  letter-spacing: 0.14em;
+}
+
+.wp_home .wp_tab:hover { color: var(--wp_ink); }
+
+.wp_home .wp_tab.wp_active {
+  background: transparent;
+  color: var(--wp_ink);
+}
+
+.wp_home .wp_tab.wp_active::after {
+  content: "";
+  position: absolute;
+  left: 0;
+  right: 0;
+  bottom: -1px;
+  height: 2px;
+  background: var(--wp_ink);
+}
+
+/* —— 品牌故事 —— */
+.wp_home .wp_split { grid-template-columns: 1fr 1fr; gap: 80px; }
+
+.wp_home .wp_splitMedia img { height: 560px; }
+.wp_home .wp_splitMedia::after { display: none; }
+
+.wp_home .wp_splitText p { font-size: 13px; color: #6f6f6f; }
+
+.wp_home .wp_stats {
+  margin-top: 32px;
+  padding-top: 28px;
+  border-top: 1px solid #e6e6e6;
+}
+
+.wp_home .wp_statNum {
+  font-family: var(--wp_sans);
+  font-size: 38px;
+  font-weight: 300;
+  color: var(--wp_ink);
+}
+
+.wp_home .wp_statLabel {
+  font-size: 11px;
+  letter-spacing: 0.16em;
+  color: #8a8a8a;
+}
+
+/* —— AI 推荐 —— */
+.wp_home .wp_aiPanel {
+  padding: 60px;
+  border-radius: 0;
+  background: #1c3527;
+}
+
+.wp_home .wp_aiTitle {
+  font-family: var(--wp_sans);
+  font-size: 32px;
+  font-weight: 300;
+  letter-spacing: 0.04em;
+}
+
+.wp_home .wp_chip { border-radius: 0; font-size: 12px; }
+.wp_home .wp_chip:hover { border-color: var(--wp_cyan); color: var(--wp_cyan); }
+
+.wp_home .wp_chip.wp_active {
+  background: var(--wp_cyan);
+  border-color: var(--wp_cyan);
+  color: #fff;
+}
+
+.wp_home .wp_aiQuestion { border-radius: 0; }
+
+.wp_home .wp_aiPanel .wp_btnLight {
+  border-radius: 0;
+  background: var(--wp_cyan);
+  color: #fff;
+  font-size: 12px;
+  letter-spacing: 0.14em;
+}
+
+.wp_home .wp_aiPanel .wp_btnLight:hover { background: #008fbe; }
+
+.wp_home .wp_aiItem { border-radius: 0; }
+
+/* —— 页脚 —— */
+.wp_home .wp_footer {
+  padding-top: 72px;
+  background: #f7f6f4;
+  border-top: 1px solid #ececec;
+  color: #333;
+}
+
+.wp_home .wp_footerBrand .wp_logo .iconfont { color: var(--wp_cyan); }
+.wp_home .wp_footerBrand .wp_logoText { color: var(--wp_ink); }
+.wp_home .wp_footerBrand p { color: #777; }
+
+.wp_home .wp_footerTitle {
+  color: var(--wp_ink);
+  font-size: 11px;
+  letter-spacing: 0.2em;
+}
+
+.wp_home .wp_footerList li { color: #777; }
+.wp_home .wp_footerList a:hover { color: var(--wp_cyan); }
+
+.wp_home .wp_social a { border-radius: 0; border-color: #ddd; }
+.wp_home .wp_social a:hover { border-color: var(--wp_cyan); color: var(--wp_cyan); }
+
+.wp_home .wp_footerBottom {
+  border-top-color: #e6e6e6;
+  color: #999;
+}
+

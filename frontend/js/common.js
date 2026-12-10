@@ -67,6 +67,8 @@
             <a class="wp_userLink" id="wp_userLink" href="login.html">
               <i class="iconfont icon-wode"></i><span id="wp_userText">登录 / 注册</span>
             </a>
+            <a class="wp_headerTextLink" href="search.html">搜索</a>
+            <a class="wp_headerTextLink" href="profile.html">收藏</a>
           </div>
         </div>
       </header>
